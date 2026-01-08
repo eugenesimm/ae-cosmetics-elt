@@ -12,4 +12,4 @@ SELECT
   COALESCE(SUM(price) FILTER(WHERE event_type='purchase' AND price < 0), 0) AS return_amount,
   COALESCE(SUM(price) FILTER(WHERE event_type='putchase'), 0) AS net_revenue
 FROM stg_events
-GROUP BY event_date, product_id
+GROUP BY event_date, product_id;
